@@ -1,26 +1,76 @@
 @import "tailwindcss";
+@plugin '../hero.js';
+/* Note: You may need to change the path to fit your project structure */
+@source '../../node_modules/@heroui/theme/dist/**/*.{js,ts,jsx,tsx}';
+@custom-variant dark (&:is(.dark *));
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/* ১. প্লাগইন লোড করা (শুধুমাত্র একবার) */
+@plugin "daisyui";
+
+/* ২. কাস্টম থিম কনফিগারেশন */
+@plugin "daisyui/theme" {
+  name: "FoodTheme";
+  default: true;
+  prefersdark: false;
+  color-scheme: light;
+
+  /* কোর কালারস */
+  --color-primary: #256c1c;       /* Deep Green */
+  --color-secondary: #facc15;     /* Fresh Yellow */
+  
+  /* বেস কালারস (ব্যাকগ্রাউন্ড) */
+  --color-base-100: #ffffff;
+  --color-base-200: #f7fcf6;
+  --color-base-300: #e8f5e9;
+
+  /* কন্টেন্ট বা টেক্সট কালার (বেস্ট প্র্যাকটিস) */
+  --color-base-content: #1f2937;  /* টেক্সট যেন পরিষ্কার দেখা যায় */
+  
+  /* রেডিয়াস ও শ্যাডো */
+  --radius-selector: 1rem;        /* ইনপুট ও কার্ডের জন্য */
+  --radius-field: 0.5rem;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@layer base {
+  body {
+    @apply bg-gray-200 text-black dark:bg-slate-950 dark:text-gray-200 transition-colors duration-300;
   }
 }
+html {
+  scroll-behavior: smooth;
+}
+.threads-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+
+@layer utilities {
+  @keyframes marquee {
+    from { transform: translateX(0); }
+    to { transform: translateX(calc(-100% - var(--gap))); }
+  }
+
+  @keyframes marquee-vertical {
+    from { transform: translateY(0); }
+    to { transform: translateY(calc(-100% - var(--gap))); }
+  }
+
+  .animate-marquee {
+    animation: marquee var(--duration) linear infinite;
+  }
+
+  .animate-marquee-vertical {
+    animation: marquee-vertical var(--duration) linear infinite;
+  }
+
+  .spin {
+  animation: spin 5s linear infinite;
+}
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
 }
