@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect } from "react";
+import { useState } from "react";
 import { 
   motion, 
   AnimatePresence, 
@@ -67,15 +67,15 @@ const Navbar = () => {
     >
       <Container>
         <nav className={`
-          flex items-center justify-between p-2 lg:p-3 rounded-full transition-all duration-500 border
+          flex items-center justify-between p-1 md:p-3 rounded-full transition-all duration-500 border
           ${isScrolled 
-            ? "bg-white/80 dark:bg-black/40 backdrop-blur-xl shadow-2xl border-white/20 dark:border-white/10 mx-2 lg:mx-0" 
+            ? "bg-white/80 dark:bg-black/40 backdrop-blur-xl shadow-2xl border-white/20 dark:border-white/10" 
             : "bg-white/70 dark:bg-white/5 backdrop-blur-md border-transparent"
           }`}
         >
           
           {/* Logo Section */}
-          <Link href="/" className="flex items-center gap-2 cursor-pointer ml-2">
+          <Link href="/" className="flex items-center gap-2 cursor-pointer">
             <motion.div 
               whileHover={{ rotate: 360 }}
               transition={{ duration: 0.6 }}

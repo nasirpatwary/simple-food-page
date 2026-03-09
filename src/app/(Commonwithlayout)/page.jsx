@@ -7,6 +7,7 @@ import Testimonials from "../components/Testimonials";
 import WhyChooseUs from "../components/WhyChooseUs";
 import AboutUs2 from "@/components/mvpblocks/about-us-2";
 import Faq1 from "@/components/mvpblocks/faq-1";
+import ContactUs from "@/components/ui/contactUs";
 const HomePage = () => {
   return (
     <div>
@@ -30,6 +31,9 @@ const HomePage = () => {
       </section>
       <section>
         <CategorySlider />
+      </section>
+      <section>
+        <ContactUs />
       </section>
       <section>
         <Faq1 />

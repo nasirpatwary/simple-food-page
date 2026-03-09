@@ -66,7 +66,7 @@ export default function Hero() {
   const [activeIndex, setActiveIndex] = useState(0);
 
   return (
-    <section className="relative w-full">
+    <section id="hero" className="relative w-full">
       <Swiper
         // ... (Swiper settings ager motoi)
         modules={[Autoplay, EffectFade]}
@@ -143,8 +143,8 @@ export default function Hero() {
                           transition={{ delay: 1, duration: 0.5, type: "spring", stiffness: 100 }}
                           className="flex flex-wrap gap-4 justify-center mt-10"
                         >
-                          <MyAwesomeButton href="/products" variant="primary">Shop Now</MyAwesomeButton>
-                          <MyAwesomeButton href="/contact" variant="secondary">Contact Us</MyAwesomeButton>
+                          <MyAwesomeButton variant="primary">Shop Now</MyAwesomeButton>
+                          <MyAwesomeButton variant="secondary">Contact Us</MyAwesomeButton>
                         </motion.div>
 
                       </div>

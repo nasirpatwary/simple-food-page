@@ -30,7 +30,7 @@ export default function OurProducts() {
     <section id="products" className="py-20 bg-slate-50 dark:bg-slate-950 min-h-screen transition-colors">
       <Container>
         {/* Header Section */}
-        <div className="flex flex-col md:flex-row justify-between items-center gap-6 mb-12">
+        <div className="flex flex-wrap justify-between items-center gap-6 mb-12">
           <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold">Our Products</h1>
           
           {/* Search Bar */}
@@ -52,7 +52,7 @@ export default function OurProducts() {
               <button
                 key={cat}
                 onClick={() => setSelectedCategory(cat)}
-                className={`px-6 py-2 rounded-full text-lg font-medium transition-all ${
+                className={`px-6 py-2 shadow rounded-full text-lg font-medium transition-all ${
                   selectedCategory === cat 
                   ? "bg-primary text-white shadow-lg shadow-primary/30" 
                   : "bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-400 hover:bg-slate-100"
@@ -100,7 +100,7 @@ export default function OurProducts() {
                     className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" 
                   />
                   <div className="absolute inset-0 dark:bg-black/30  transition-opacity duration-300" />
-                  <div className="absolute top-4 right-4 bg-white/90 backdrop-blur-md px-3 py-1 rounded-full flex items-center gap-1 text-sm font-bold text-slate-800 shadow-sm">
+                  <div className="absolute top-4 right-4 bg-white/90 backdrop-blur-md px-3 py-1 rounded-full flex items-center gap-1 text-sm font-bold text-slate-800 shadow">
                     <Star size={14} className="fill-yellow-400 text-yellow-400" /> {product.rating}
                   </div>
                 </div>

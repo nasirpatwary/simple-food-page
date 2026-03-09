@@ -87,9 +87,9 @@ export default function HighestQuality() {
                 initial={{ opacity: 0, x: -50 }}
                 whileInView={{ opacity: 1, x: 0 }}
                 transition={{ delay: index * 0.2 }}
-                className="flex items-center gap-6 text-right lg:flex-row-reverse"
+                className="flex items-center gap-6 lg:text-right lg:flex-row-reverse"
               >
-                <div className={`flex-shrink-0 w-16 h-16 ${item.bgColor} rounded-full flex items-center justify-center text-2xl shadow-sm border-2 border-white`}>
+                <div className={`flex-shrink-0 w-16 h-16 ${item.bgColor} rounded-full flex items-center justify-center text-2xl shadow-md border-2 border-white`}>
                   {item.icon}
                 </div>
                 <div>
@@ -134,7 +134,7 @@ export default function HighestQuality() {
                 transition={{ delay: index * 0.2 }}
                 className="flex items-center gap-6"
               >
-                <div className={`flex-shrink-0 w-16 h-16 ${item.bgColor} rounded-full flex items-center justify-center text-2xl shadow-sm border-2 border-white`}>
+                <div className={`flex-shrink-0 w-16 h-16 ${item.bgColor} rounded-full flex items-center justify-center text-2xl shadow-md border-2 border-white`}>
                   {item.icon}
                 </div>
                 <div>

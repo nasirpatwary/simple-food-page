@@ -52,7 +52,7 @@ const secondaryImageVariants = {
 
 export default function CategorySlider() {
   return (
-    <section className="py-16 transition-colors duration-500">
+    <section id="category" className="py-16 transition-colors duration-500">
       <Container>
         <div className="mb-10 text-center lg:text-left">
           <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold">
