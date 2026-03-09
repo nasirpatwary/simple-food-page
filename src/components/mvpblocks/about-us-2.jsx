@@ -229,7 +229,7 @@ export default function AboutUs2() {
             initial={{ opacity: 0, y: 30 }}
             animate={aboutInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 30 }}
             transition={{ duration: 0.7, delay: 0.5, ease: "easeOut" }}
-            className="mt-16 flex items-start gap-4">
+            className="mt-16 space-y-4 md:space-y-0 md:flex items-start gap-4">
             <div className="from-primary/20 to-primary/5 text-primary inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-gradient-to-br">
               <Building className="h-5 w-5" />
             </div>
